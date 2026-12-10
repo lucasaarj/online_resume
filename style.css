@@ -142,3 +142,22 @@ h2 { font-size: clamp(31px, 4vw, 45px); line-height: 1.18; letter-spacing: -.055
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Prévia visual do Leque de Vagas */
+.visual-leque { background: radial-gradient(circle at 50% 45%, rgba(224,151,89,.23), transparent 64%), #2a211d; }
+.job-board-preview { width: 82%; padding: 15px; border: 1px solid rgba(245,192,145,.28); border-radius: 8px; background: #211d1b; box-shadow: 0 20px 45px rgba(0,0,0,.35); transform: rotate(-2deg); }
+.job-board-top, .job-board-search { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.job-board-top { color: #f2c59f; font: 8px var(--mono); letter-spacing: .08em; padding-bottom: 12px; border-bottom: 1px solid rgba(245,192,145,.14); }
+.job-board-top span { color: #a9907e; font-size: 6px; }
+.job-board-search { margin: 12px 0 9px; padding: 8px; border: 1px solid rgba(245,192,145,.16); border-radius: 4px; color: #aa9a8d; font: 7px var(--mono); }
+.job-board-search i { width: 7px; height: 7px; border: 1px solid #bb8257; border-radius: 50%; }
+.job-board-search b { flex: 1; font-weight: 400; }
+.job-board-search span { color: #efbd91; }
+.job-listing { display: flex; align-items: center; gap: 8px; margin-top: 7px; padding: 9px 7px; border: 1px solid rgba(245,192,145,.12); border-radius: 4px; }
+.job-avatar { display: grid; place-items: center; flex: 0 0 24px; height: 24px; border-radius: 5px; background: #514032; color: #f0c59d; font: 10px var(--mono); }
+.job-avatar-alt { background: #324447; color: #a5d4ca; }
+.job-listing div { display: grid; gap: 4px; flex: 1; min-width: 0; }
+.job-listing div b { overflow: hidden; color: #e7d9ce; font-size: 7px; text-overflow: ellipsis; white-space: nowrap; }
+.job-listing small { color: #a18f81; font: 6px var(--mono); }
+.job-listing em { color: #9dd8ba; font: 6px var(--mono); font-style: normal; }
+.project-links { display: flex; flex-wrap: wrap; gap: 18px; }
